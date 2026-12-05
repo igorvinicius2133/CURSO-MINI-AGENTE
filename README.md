@@ -51,7 +51,7 @@ localmente pelo `03_chunks.py`.
 ## Requisitos
 
 - Windows com PowerShell (os comandos abaixo foram testados nele)
-- Python 3.14
+- Python 3.14 (versão em que o projeto foi testado) e Git
 - Uma chave de API da OpenAI com saldo (o chat usa a API; os embeddings são locais e gratuitos)
 - Internet na **primeira execução**, para baixar o modelo de embeddings
 
